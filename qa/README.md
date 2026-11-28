@@ -1,5 +1,7 @@
 # RetailGuard AI – Inventory Investigation (E2E & UI Testing)
 
+<img width="1433" height="738" alt="E2E - UI- TESTING" src="https://github.com/user-attachments/assets/3e7635b8-e300-41f6-8fb9-e1979f4d9e37" />
+
 An end-to-end n8n workflow that downloads retail case data, checks each record against
 inventory, discount and returns rules, publishes the results, captures a UI screenshot,
 and emails a pass/fail run report.
@@ -55,6 +57,8 @@ n8n · JavaScript · GitHub (data source) · Browserless (headless browser) · G
 - Rule thresholds are illustrative and easy to change in the rules node.
 
 # RetailGuard AI – Run All Test Scenarios
+
+<img width="1435" height="733" alt="ALL TEST SCENARIOS" src="https://github.com/user-attachments/assets/2d29062e-536a-4b49-94d6-67e7825a45dc" />
 
 An automated n8n test suite that checks the RetailGuard rules engine against
 known datasets and reports PASS/FAIL for every test case.
